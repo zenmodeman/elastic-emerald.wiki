@@ -147,18 +147,6 @@ Current Level Caps:
 * Until beating Roxanne: 15  
 * Until beating Brawly: 19
 
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-## 
-
 ## EV Mode
 
 If EV mode is enabled, the player can gain EVs and trainers will have them. EV mode operates on EV caps between progression. The total EV cap is `2 * individual-stat EV cap + 4`. 
@@ -172,17 +160,7 @@ If EV mode is enabled, the player can gain EVs and trainers will have them. EV m
 * 6 badges: individual-stat EV cap of 228; total EV cap of 460  
 * 7 badges: individual-stat EV cap of 252; total EV cap of 508
 
-# 
 
-# 
-
-# 
-
-# 
-
-# 
-
-# 
 
 # EXP and Money
 
