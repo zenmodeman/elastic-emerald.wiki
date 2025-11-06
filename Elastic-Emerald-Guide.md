@@ -44,7 +44,7 @@ The debug menu can help get out of weird states by enabling warping and such, an
 * Devon Corp First Floor now has an elderly man who changes IVs based on Bottle Caps. The custom Plain Bottle Caps is a more abundant variant that sets a single stat’s IVs to 15\. The player begins with a dozen Plain Bottle Caps in their PC.  
 * Gym Leaders now have the option to be battled in either Single or Double battles.
 
-# Mode Options {#mode-options}
+# Mode Options
 
 ## Monotype Mode
 
