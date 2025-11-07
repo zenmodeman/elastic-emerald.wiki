@@ -453,7 +453,7 @@
   - Grassy Glide
 
 **AI Notes:**  
-- **Trick + Sticky Barb** has a **+2 score**, but if the target mon is faster, has no held item, and is expected to use a contact move, Trick only has a **50% chance** to get +1 score.  
+- **Trick + Sticky Barb** normally has a **+2 score**, but if the target mon is faster, has no held item, and is expected to use a contact move, Trick only has a **50% chance** to get +1 score.  
 - If Trick was used the previous turn, there is a **50% chance** to skip all Trick incentives.
 
 **Battle Notes:** Requires beating **Youngster James** and **Bug Catcher Lyle** to fight.
