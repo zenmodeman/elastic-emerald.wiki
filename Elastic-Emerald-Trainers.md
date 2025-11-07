@@ -1061,7 +1061,7 @@
 - **EVs:** 20 HP / 44 Def / 16 SpD  
 - **Nature:** Calm  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
 
   - Supersonic
   - Water Pulse
@@ -1074,7 +1074,7 @@
 - **EVs:** 32 HP / 32 Def / 32 Spe  
 - **Nature:** Jolly  
 - **IVs:** 15 HP / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Yawn
   - Bite
   - Trailblaze
@@ -1086,7 +1086,7 @@
 - **EVs:** 16 HP / 16 Atk / 16 Def / 16 SpD / 32 Spe  
 - **Nature:** Quirky  
 - **IVs:** 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe  
-- **Moves:
+- **Moves:**
   - Focus Energy
   - Double Kick
   - Incinerate
@@ -1106,7 +1106,7 @@
 - **EVs:** 20 HP / 36 Def / 28 SpD / 12 Spe  
 - **Nature:** Serious  
 - **IVs:** 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe  
-- **Moves:
+- **Moves:**
   - Aerial Ace
   - Mega Drain
   - Fury Cutter
@@ -1123,7 +1123,7 @@
 - **EVs:** 20 HP / 20 Def / 12 SpA / 20 SpD  
 - **Nature:** Bold  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Will-O-Wisp
   - Recover
   - Smog
@@ -1137,7 +1137,7 @@
 - **EVs:** 36 HP / 12 Def / 16 SpA / 36 SpD  
 - **IVs:** 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe  
 - **Nature:** Serious  
-- **Moves:
+- **Moves:**
   - Rock Smash
   - Supersonic
   - Mud Bomb
@@ -1156,7 +1156,7 @@
 - **EVs:** 12 HP / 16 Atk / 28 Def / 12 SpD  
 - **Nature:** Quirky  
 - **IVs:** 12 HP / 12 Def / 12 SpA / 12 SpD / 12 Spe  
-- **Moves:
+- **Moves:**
   - Fly
   - Agility
   - Bite
@@ -1168,7 +1168,7 @@
 - **EVs:** 28 Atk / 36 SpA / 20 SpD  
 - **Nature:** Quiet  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Mud Shot
   - Razor Leaf
   - Leech Seed
@@ -1186,7 +1186,7 @@
 - **Level:** 14  
 - **EVs:** 20 HP / 32 Def / 12 Spe  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Supersonic
   - Aurora Beam
   - Acupressure
@@ -1197,7 +1197,7 @@
 - **Level:** 14  
 - **EVs:** 32 HP / 4 Def / 32 SpD  
 - **IVs:** 15 HP / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Flatter
   - Topsy-Turvy
   - Wrap
@@ -1212,7 +1212,7 @@
 - **EVs:** 4 HP / 20 Atk / 4 Def / 20 SpA / 4 SpD / 20 Spe  
 - **Nature:** Quirky  
 - **IVs:** 15 HP / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Screech
   - Secret Power
   - Psybeam
@@ -1224,7 +1224,7 @@
 - **EVs:** 28 Atk / 20 SpA / 20 SpD / 20 Spe  
 - **Nature:** Hardy  
 - **IVs:** 15 HP / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Water Sport
   - Flip Turn
   - Hypnosis
@@ -1236,13 +1236,13 @@
 - **EVs:** 20 HP / 48 Atk / 8 Def / 20 Spe  
 - **Nature:** Adamant  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Bounce
   - Flail
   - Tackle
   - Splash
 
-**Mechanics Notes:
+**Mechanics Notes:**
 
 - Damp heals **33%** after Water Sport or Rain has been activated, or the mon switches in while they are active.  
 - Damp Rock extends **Water Sport** to **8 turns**.
@@ -1264,7 +1264,7 @@
 - **EVs:** 20 HP / 31 Atk / 20 Def / 20 SpD  
 - **Nature:** Impish  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Vise Grip
   - Rock Smash
   - Leer
@@ -1276,7 +1276,7 @@
 - **EVs:** 20 HP / 47 Atk / 20 Def / 8 SpD  
 - **Nature:** Careful  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Rock Smash
   - Stomp
   - Smack Down
@@ -1293,7 +1293,7 @@
 - **EVs:** 43 Atk / 32 Def / 24 Spe  
 - **Nature:** Careful  
 - **IVs:** 15 HP / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Arm Thrust
   - Comet Punch
   - Power Trip
@@ -1305,7 +1305,7 @@
 - **EVs:** 8 HP / 35 Atk / 20 Def / 20 SpD / 8 Spe  
 - **Nature:** Jolly  
 - **IVs:** 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
-- **Moves:
+- **Moves:**
   - Fury Attack
   - Rock Smash
   - Pluck
@@ -1322,7 +1322,7 @@
 - **EVs:** 12 HP / 34 Atk / 12 Def / 12 SpD / 28 Spe  
 - **Nature:** Jolly  
 - **IVs:** 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
-- **Moves:
+- **Moves:**
   - Rock Smash
   - Low Sweep
   - Quick Guard
@@ -1334,7 +1334,7 @@
 - **EVs:** 4 HP / 40 Atk / 28 Def / 28 SpD  
 - **Nature:** Impish  
 - **IVs:** 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
-- **Moves:
+- **Moves:**
   - Bulk Up
   - Seismic Toss
   - Vital Throw
