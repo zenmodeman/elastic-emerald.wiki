@@ -1178,8 +1178,9 @@
 
 ## Route 106 (Land to the Left of Dewford)
 
-### Fisherman Ned — *Optional*
+### Fisherman Ned — *Optional Spinner*
 > Fisherman directly above Dewford
+
 **Tentacool** @ Honey  
 - **Ability:** Clear Body  
 - **Level:** 14  
@@ -1204,6 +1205,7 @@
 
 ### Fisherman Elliot — *Mandatory to reach Granite Cave*
 > Fisherman next to Granite Cave
+
 **Remoraid** @ Sea Incense  
 - **Ability:** Hustle  
 - **Level:** 14  
@@ -1341,4 +1343,5 @@
 ---
 
 ## Dewford Gym
+
 
