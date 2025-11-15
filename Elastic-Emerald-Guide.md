@@ -12,9 +12,9 @@ This version’s contents end right before Mr.Briney takes the player to Dewford
 
 # Reference Links
 
-Release Page: [https://github.com/zenmodeman/elastic-emerald/releases](https://github.com/zenmodeman/elastic-emerald/releases)  
-Main Spreadsheet: [https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing)  
-Documentation Folder: [https://drive.google.com/drive/folders/1r9yykx9H6t7KH1WKjZMBmJKSwGVNgmfJ?usp=sharing](https://drive.google.com/drive/folders/1r9yykx9H6t7KH1WKjZMBmJKSwGVNgmfJ?usp=sharing)
+[Release Page](https://github.com/zenmodeman/elastic-emerald/releases)  
+[Main Spreadsheet](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing)  
+[Documentation Folder](https://drive.google.com/drive/folders/1r9yykx9H6t7KH1WKjZMBmJKSwGVNgmfJ?usp=sharing)
 
 # Debug Mode
 
