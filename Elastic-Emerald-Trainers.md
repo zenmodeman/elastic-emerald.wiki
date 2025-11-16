@@ -1,7 +1,8 @@
 
 # Elastic Emerald — Trainer Documentation
 
-> Any specified EVs apply only to EV mode. There are some additional information such as some select AI notes for particular fights.
+-  Any specified EVs apply only to EV mode. 
+- There are some additional information such as some select AI notes for particular fights. (Note that unlike in vanilla Emerald, the best damaging move gets a +1 score.)
 
 ---
 
@@ -1257,8 +1258,9 @@
 
 ## Granite Cave — area outside Steven's Room
 
-### Black Belt Daichi (left-most Black Belt)
-> Can be fought before Brawly, and is mandatory for story progression after Brawly. Gives a **Muscle Band**. His Pokémon have excess Attack EVs for flavor.
+### Black Belt Daichi — Mandatory to reach Steven's Room
+- The left-most Black Belt outside Steven's Room
+-  Can be fought before Brawly, and is mandatory for story progression after Brawly. Gives a **Muscle Band**. His Pokémon have excess Attack EVs for flavor.
 
 **Crabrawler** @ Muscle Band  
 - **Ability:** Hyper Cutter  
@@ -1286,8 +1288,9 @@
 
 ---
 
-### Black Belt Kenji (center Black Belt)
-> Can be fought before Brawly, and is mandatory for story progression after Brawly. Gives **Protective Pads**. His Pokémon have excess Attack EVs for flavor.
+### Black Belt Kenji — Mandatory to reach Steven's Room
+- The center Black Belt outside Steven's room.
+- Can be fought before Brawly, and is mandatory for story progression after Brawly. Gives **Protective Pads**. His Pokémon have excess Attack EVs for flavor.
 
 **Pancham** @ Protective Pads  
 - **Ability:** Iron Fist  
@@ -1315,9 +1318,10 @@
 
 ---
 
-### Black Belt Ryuji (Right-most Black Belt, blocking Steven's room)
-> **Double Battle** 
-> Is mandatory for story progression, but can't be fought until beating Brawly, Daichi, and Kenji. Gives a **Black Belt**. Has excess Atk EVs for flavor.
+### Black Belt Ryuji — Mandatory to reach Steven's Room
+- **Double Battle**
+- The right-most black belt outside Steven's room, and the Black Belt directly blocking the entrance.
+- Is mandatory for story progression, but can't be fought until beating Brawly, Daichi, and Kenji. Gives a **Black Belt**. Has excess Atk EVs for flavor.
 
 **Sawk** @ Black Belt  
 - **Ability:** Sturdy  
@@ -1360,8 +1364,7 @@
 	- Peck  
 	- Leer
 ### Black Belt Takao — Optional
-> Takao is found on the left side of Dewford Gym
-> 
+- Takao is found on the left side of Dewford Gym
 **Machop** @ Iapapa Berry  
 - **Ability**: Guts  
 - **Level**: 15  
@@ -1372,5 +1375,85 @@
 	- Karate Chop  
 	- Heavy Slam  
 	- Encore 
+### Battle Girl Lilith and Sailor Brenden — Optional Double Battle
+- These two trainers are on  the right side of the Gym. 
 
+#### Battle Girl Lilith
+**Riolu** @ Micle Berry  
+	**Ability**: Prankster  
+	**Level**: 15  
+	**EVs**: 20 HP / 20 Atk / 36 SpA / 20 Spe  
+	**Serious** Nature  
+	**IVs**: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
+	- Me First  
+	- Mind Reader  
+	- Focus Blast  
+	- Iron Tail
+#### Sailor Brenden
+**Croagunk** @ Oran Berry  
+	Ability: Anticipation  
+	Level: 15  
+	EVs: 40 Atk / 20 Def / 20 SpD  
+	Hardy Nature  
+	IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
+	- Mud-Slap  
+	- Poison Sting  
+	- Astonish  
+	- Taunt
+### Battle Girl Jocelyn and Black Belt Cristian — Mandatory Double Battle
 
+#### Battle Girl Jocelyn
+- Crabrawler and Timburr both have excess Attack EVs
+
+**Crabrawler** @ Shell Bell  
+	Ability: Hyper Cutter  
+	Level: 16  
+	EVs: 16 HP / 34 Atk / 32 Def  
+	Impish Nature  
+	IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
+	- Upper Hand  
+	- Liquidation  
+	- Reversal  
+	- Dizzy Punch
+
+**Timburr** @ Silk Scarf  
+	Ability: Guts  
+	Level: 16  
+	EVs: 16 HP / 38 Atk / 24 Def  
+	Adamant Nature  
+	IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
+	- Force Palm  
+	- Smelling Salts  
+	- Payback  
+	- Helping Hand
+#### Black Belt Cristian
+**Sneasel-Hisui** @ Payapa Berry  
+	Ability: Pickpocket  
+	Level: 16  
+	EVs: 28 HP / 34 Atk / 36 Spe  /*Excess Atk EVs by 6 points*/
+	Careful Nature  
+	IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
+	- Fake Out  
+	- Coaching  
+	- Trailblaze  
+	- Rock Smash
+
+**Mankey** @ Loaded Dice  
+	Ability: Vital Spirit  
+	Level: 16  
+	EVs: 20 HP / 36 Atk / 44 Spe  /*Excess Atk EVs by 12 points*/
+	Jolly Nature  
+	IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
+	- Foresight  
+	- Power-Up Punch  
+	- Fury Swipes  
+	- Swagger
+**AI Notes:**  
+- The AI computes loaded Dice Fury Swipes as 4.5x the base power of Fury Swipes.
+- **Coaching**
+	- -10 score if either of the player's mons is faster than both the Coaching mon and its partner, and that player mon can KO the partner mon. 
+	- In the case that the coaching mon is faster than all AI mons that can KO the partner,  the AI simulates the partner gaining the coaching stat changes. If the partner can still be fast killed by a player mon after gaining those stat changes, a -10 score is applied.
+	- Since all partners have physical moves, disincentives for player slow kills are ignored.
+	- While the partner is at half health or above:
+		- General +1 score.
+		- Since all partners have physical moves, there's a 50% chance to get a score increase. This increase is +2 if the partner has a neutral Attack stat stage or worse and +1 otherwise. 
