@@ -1455,5 +1455,5 @@
 	- In the case that the coaching mon is faster than all AI mons that can KO the partner,  the AI simulates the partner gaining the coaching stat changes. If the partner can still be fast killed by a player mon after gaining those stat changes, a -10 score is applied.
 	- Since all partners have physical moves, disincentives for player slow kills are ignored.
 	- While the partner is at half health or above:
-		- General +1 score.
+		- General +1 score (equalizing Coaching with best damaging move when no disincentives are applied).
 		- Since all partners have physical moves, there's a 50% chance to get a score increase. This increase is +2 if the partner has a neutral Attack stat stage or worse and +1 otherwise. 
