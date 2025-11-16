@@ -1401,14 +1401,11 @@
 	- Astonish  
 	- Taunt
 ### Battle Girl Jocelyn and Black Belt Cristian — Mandatory Double Battle
-
 #### Battle Girl Jocelyn
-- Crabrawler and Timburr both have excess Attack EVs
-
 **Crabrawler** @ Shell Bell  
 	Ability: Hyper Cutter  
 	Level: 16  
-	EVs: 16 HP / 34 Atk / 32 Def  
+	EVs: 16 HP / 34 Atk / 32 Def   (Excess Atk EVs)
 	Impish Nature  
 	IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
 	- Upper Hand  
@@ -1419,7 +1416,7 @@
 **Timburr** @ Silk Scarf  
 	Ability: Guts  
 	Level: 16  
-	EVs: 16 HP / 38 Atk / 24 Def  
+	EVs: 16 HP / 38 Atk / 24 Def  (Excess Atk EVs)
 	Adamant Nature  
 	IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
 	- Force Palm  
@@ -1430,7 +1427,7 @@
 **Sneasel-Hisui** @ Payapa Berry  
 	Ability: Pickpocket  
 	Level: 16  
-	EVs: 28 HP / 34 Atk / 36 Spe  /*Excess Atk EVs by 6 points*/
+	EVs: 28 HP / 34 Atk / 36 Spe  (*Excess Atk EVs by 6 points)
 	Careful Nature  
 	IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
 	- Fake Out  
@@ -1441,7 +1438,7 @@
 **Mankey** @ Loaded Dice  
 	Ability: Vital Spirit  
 	Level: 16  
-	EVs: 20 HP / 36 Atk / 44 Spe  /*Excess Atk EVs by 12 points*/
+	EVs: 20 HP / 36 Atk / 44 Spe  (*Excess Atk EVs by 12 points*)
 	Jolly Nature  
 	IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
 	- Foresight  
