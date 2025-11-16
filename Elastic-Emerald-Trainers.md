@@ -1,3 +1,4 @@
+
 # Elastic Emerald — Trainer Documentation
 
 > Any specified EVs apply only to EV mode. There are some additional information such as some select AI notes for particular fights.
@@ -244,6 +245,7 @@
 ---
 
 ### Schoolkid Jimmy — *Branched Mandatory / Optional*
+**Item note:** Jimmy is guarding the hidden **Ability Patch**.
 **Ekans (M)** @ Chesto Berry  
 - **Ability:** Shed Skin  
 - **Level:** 8  
@@ -268,7 +270,7 @@
   - Sandstorm
   - Metal Claw
 
-**Item note:** Jimmy is guarding the hidden **Ability Patch**.
+
 
 ---
 
@@ -1314,7 +1316,8 @@
 ---
 
 ### Black Belt Ryuji (Right-most Black Belt, blocking Steven's room)
-> Double Battle. Is mandatory for story progression, but can't be fought until beating Brawly, Daichi, and Kenji. Gives a **Black Belt**. Has excess Atk EVs for flavor.
+> **Double Battle** 
+> Is mandatory for story progression, but can't be fought until beating Brawly, Daichi, and Kenji. Gives a **Black Belt**. Has excess Atk EVs for flavor.
 
 **Sawk** @ Black Belt  
 - **Ability:** Sturdy  
@@ -1343,5 +1346,31 @@
 ---
 
 ## Dewford Gym
+
+### Battle Girl Laura — Mandatory
+
+**Farfetch’d-Galar** @ Stick  
+- **Ability**: Scrappy  
+- **Level**: 15  
+- **EVs**: 32 HP / 36 Atk / 32 Def  
+- **Impish** Nature  
+- **IVs**: 15 HP / 16 Def / 15 SpA / 15 SpD / 15 Spe  
+	- Counter  
+	- Feint  
+	- Peck  
+	- Leer
+### Black Belt Takao — Optional
+> Takao is found on the left side of Dewford Gym
+> 
+**Machop** @ Iapapa Berry  
+- **Ability**: Guts  
+- **Level**: 15  
+- **EVs**: 48 HP / 48 Def / 8 SpD  
+- **Impish** Nature  
+- **IVs**: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
+	- Bide  
+	- Karate Chop  
+	- Heavy Slam  
+	- Encore 
 
 
