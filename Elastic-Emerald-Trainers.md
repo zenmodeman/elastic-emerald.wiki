@@ -844,8 +844,7 @@
 ### Gym Leader Roxanne — *Mandatory (4 possible fights)*
 - Player can choose between **Singles** or **Doubles** Roxanne. Singles Roxanne has the additional **Force Setup First Turn** flag that results in **Sandstorm** almost always being used Turn 1.  
 - **4-mon Roxanne** occurs in non-Monotype, or a favorable Monotype: **Mono Fighting, Water, Grass, Steel, Ground**.
-
-> Roxanne has 4 possible team formats: 3-mon singles, 4-mon singles, 3-mon doubles, 4-mon doubles. Below lists each.
+- Roxanne has 4 possible team formats: 3-mon singles, 4-mon singles, 3-mon doubles, 4-mon doubles. Below lists each.
 
 ---
 
@@ -1454,3 +1453,168 @@
 	- While the partner is at half health or above:
 		- General +1 score (equalizing Coaching with best damaging move when no disincentives are applied).
 		- Since all partners have physical moves, there's a 50% chance to get a score increase. This increase is +2 if the partner has a neutral Attack stat stage or worse and +1 otherwise. 
+### Gym Leader Brawly — *Mandatory (4 possible fights)*
+- Player can choose between **Singles** or **Doubles** Brawly. Singles Brawly has the additional **Force Setup First Turn** flag that results in **Light Screen** almost always being used Turn 1.  
+- **4-mon Brawly** occurs in non-Monotype, **Mono Water**, or a favorable Monotype: **Mono Flying, Psychic, Fairy, Poison, Ghost, Bug.** (Water is included solely because of the abundance of Water types, despite having a neutral matchup.)
+- Brawly has 4 possible team formats: 3-mon singles, 4-mon singles, 3-mon doubles, 4-mon doubles. Below lists each.
+#### Gym Leader Brawly (4-mon Singles)
+**Meditite** @ Coba Berry
+	Ability: Pure Power  
+	Level: 17  
+	EVs: 48 Atk / 32 Def / 16 Spe  
+	Naive Nature  
+	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	- Low Kick  
+	- Psychic  
+	- Light Screen  
+	- Rock Tomb  
+
+**Pignite** @ Expert Belt  
+	Ability: Blaze  
+	Level: 17  
+	EVs: 8 HP / 48 Atk / 32 Def  
+	Naughty Nature  
+	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	- Grass Knot  
+	- Low Kick  
+	- Flame Charge  
+	- Work Up  
+
+**Pawniard** @ Protective Pads  
+	Ability: Inner Focus  
+	Level: 18  
+	Tera Type: Fighting  
+	EVs: 28 HP / 48 Atk / 28 Def  
+	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+	Impish Nature  
+	- Low Kick  
+	- Metal Claw  
+	- Taunt  
+	- Assurance  
+
+**Makuhita** @ Eviolite  
+	Ability: Sheer Force  
+	Level: 19  
+	EVs: 4 HP / 48 Atk / 48 Def  
+	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+	Adamant Nature  
+	- Bulk Up  
+	- Force Palm  
+	- Bulldoze 
+	- Body Slam  
+
+#### Gym Leader Brawly (3-mon Singles)
+**Meditite** @ Coba Berry
+	Ability: Pure Power  
+	Level: 17  
+	EVs: 48 Atk / 32 Def / 16 Spe  
+	Naive Nature  
+	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	- Low Kick  
+	- Psychic  
+	- Light Screen  
+	- Rock Tomb  
+
+**Pawniard** @ Protective Pads  
+	Ability: Inner Focus  
+	Level: 18  
+	Tera Type: Fighting  
+	EVs: 28 HP / 48 Atk / 28 Def  
+	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+	Impish Nature  
+	- Low Kick  
+	- Metal Claw  
+	- Taunt  
+	- Assurance  
+
+**Makuhita** @ Eviolite  
+	Ability: Sheer Force  
+	Level: 19  
+	EVs: 4 HP / 48 Atk / 48 Def  
+	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+	Adamant Nature  
+	- Bulk Up  
+	- Force Palm  
+	- Bulldoze 
+	- Body Slam
+#### Gym Leader Brawly (4-mon Doubles)
+
+**Meditite** @ Coba Berry
+	Ability: Pure Power  
+	Level: 17  
+	EVs: 48 Atk / 32 Def / 16 Spe  
+	Naive Nature  
+	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	- Low Kick  
+	- Psychic  
+	- Light Screen  
+	- Rock Tomb  
+
+**Pignite** @ Expert Belt  
+	Ability: Blaze  
+	Level: 17  
+	EVs: 8 HP / 48 Atk / 32 Def  
+	Naughty Nature  
+	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	- Grass Knot  
+	- Low Kick  
+	- Flame Charge  
+	- Helping Hand
+
+**Pawniard** @ Protective Pads  
+	Ability: Inner Focus  
+	Level: 18  
+	Tera Type: Fighting  
+	EVs: 28 HP / 48 Atk / 28 Def  
+	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+	Impish Nature  
+	- Low Kick  
+	- Metal Claw  
+	- Taunt  
+	- Assurance  
+
+**Makuhita** @ Eviolite  
+	Ability: Sheer Force  
+	Level: 19  
+	EVs: 4 HP / 48 Atk / 48 Def  
+	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+	Adamant Nature  
+	- Bulk Up  
+	- Force Palm  
+	- Bulldoze 
+	- Body Slam  
+
+#### Gym Leader Brawly (3-mon Doubles)
+**Meditite** @ Coba Berry
+	Ability: Pure Power  
+	Level: 17  
+	EVs: 48 Atk / 32 Def / 16 Spe  
+	Naive Nature  
+	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	- Low Kick  
+	- Psychic  
+	- Light Screen  
+	- Rock Tomb  
+
+**Pawniard** @ Protective Pads  
+	Ability: Inner Focus  
+	Level: 18  
+	Tera Type: Fighting  
+	EVs: 28 HP / 48 Atk / 28 Def  
+	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+	Impish Nature  
+	- Low Kick  
+	- Metal Claw  
+	- Taunt  
+	- Assurance  
+
+**Makuhita** @ Eviolite  
+	Ability: Sheer Force  
+	Level: 19  
+	EVs: 4 HP / 48 Atk / 48 Def  
+	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+	Adamant Nature  
+	- Bulk Up  
+	- Force Palm  
+	- Bulldoze 
+	- Body Slam  
