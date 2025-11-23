@@ -15,7 +15,7 @@ This version’s contents end right before Mr.Briney takes the player to Dewford
 [Release Page](https://github.com/zenmodeman/elastic-emerald/releases)  
 [Main Spreadsheet](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing)  
 [Documentation Folder](https://drive.google.com/drive/folders/1r9yykx9H6t7KH1WKjZMBmJKSwGVNgmfJ?usp=sharing)
-
+[Curated Tera Types Distribution](curated-tera-type-distribution.md)
 # Debug Mode
 
 In this pre-release, Debug Mode is enabled, and will likely remain enabled until the full release. “Start \+ R” accesses the overworld debug menu. During a battle, “Select” will open the battle debug menu. In the Pokemon summary menu while not in a battle, “Select” will open the sprite debug menu, but this one is less useful for a player. 
@@ -39,9 +39,9 @@ The debug menu can help get out of weird states by enabling warping and such, an
 * An intentional choice has been made to not include a Pokevial item. But money yields make purchasing healing items not too costly, and the box link does still give some convenience.  
 * New Locations so far: Oldale Ruins (to Oldale Town’s right), Petalburg Grove (below Petalburg City), and Rustboro Sandfront (to the left of Route 115).  
 * The right end of Oldale Town contains the Tech House, which includes niche but free (even in Resource Mode) tutor moves and abilities.   
-  * Current List of abilities tutorable by the Psychic in Tech House: Keen Eye, Damp, Long Reach, Illuminate, Stalwart, Propeller Tail, Klutz, Light Metal, Rivalry, and Stakeout. This Psychic serves as a means to avoid using Ability Capsules or Ability Patches for niche abilities.  
+  * Current List of abilities tutorable by the Psychic in Tech House: Keen Eye, Big Pecks, Long Reach, Illuminate, Stalwart, Propeller Tail, Klutz, Light Metal, Rivalry, and Stakeout. This Psychic serves as a means to avoid using Ability Capsules or Ability Patches for niche abilities.  
 * The gen 9 catch rate boost to low-level Pokemon (below level 13\) is in effect, and this catch rate multiplier makes the hidden Quick Ball in Route 104 a guaranteed catch on most pokemon. This can serve as a fail-safe for one cumbersome early encounter.   
-* Devon Corp First Floor now has an elderly man who changes IVs based on Bottle Caps. The custom Plain Bottle Caps is a more abundant variant that sets a single stat’s IVs to 15\. The player begins with a dozen Plain Bottle Caps in their PC.  
+* Devon Corp First Floor now has an elderly man who changes IVs based on Bottle Caps. The custom Plain Bottle Caps is a more abundant variant that sets a single stat’s IVs to 15\. The player begins with 24 Plain Bottle Caps in their PC.  
 * Gym Leaders now have the option to be battled in either Single or Double battles.
 
 # Mode Options
@@ -125,13 +125,25 @@ Choosing this mode constrains resources in several ways:
 * Nature Mints, Bottle Caps, Ability Capsules, and Ability Patches are in limited supply.  
 * Mirror Herbs deplete after they yield an egg move
 
+## Tier Points
+A points system is applied to the player's team such that individual Pokemon get a point value and there's a points cap on the overall team.
+- This setting is not available in Monotype mode, since Monotype is already a substantial restriction on its own.
+- The team points cap is 20.
+- An individual Pokemon can have a points value up to 6 points; the average Points value is 3.
+- As an initial mock-up, much more Pokemon have a Points value of 3 than will be the case eventually. 
+- A Pokemon's points value can decrease with progression, such as with early evolution Pokemon.
+- A Pokemon's points value can increase after evolution. If an evolution causes the points value to exceed the cap, the evolution is auto-boxed into the PC. The exception is Shedinja which will simply not be generated upon Ninjask's evolution if its evolution would cause the points value to be exceeded.
 ## Curated Tera Types
-
-(Keep in mind that this mode does not have an impact in the current release, since the Tera Orb is only player accessible post-Brawly.)
-
 Choosing this option results in Tera Types being fixed and handpicked for a given Pokemon. This enables the mechanic to add an extra layer of differentiation between Pokemon based on the Tera Type that is definitively assigned to them. 
 
-If this mode is not chosen, Tera Types will be randomly generated based on Personality Type. 
+- If this mode is not chosen, Tera Types will be randomly generated based on Personality Value . 
+- Regardless of whether the Tier Points setting is chosen, if Restricted Mode is enabled, Pokemon with a Tier Points value of 4 or higher cannot Tera, aside from specific exceptions for certain forms or ability combinations.
+- **Monotype Mode integration:**
+	- If a Pokemon's  Personality Value tera type is either the chosen monotype or Tera Stellar, it takes precedence over the curated tera type. Otherwise, the curated tera type is used.
+	- The player can only Tera into either the designated Monotype or Tera Stellar; this means that Pokemon whose curated Tera Types are the chosen monotype or Stellar are guaranteed to be able to tera regardless of their personality value.
+	- The Restricted Mode condition of Tier Points 4+ still applies, but if Restricted Mode is not chosen, any Pokemon whose personality value leads to the chosen monotype or Tera Stellar is able to Tera.
+
+
 
 ## Level Caps
 
@@ -200,18 +212,6 @@ The current tera logic is centered around the STABs of the player’s Pokemon.
 * If none of the player Pokemon’s STABs are SE against the AI’s current typing, and at least one of the player’s types is SE against the Tera Type, AI will not Tera.   
 * If both of the player Pokemon’s STABs are resisted or worse by the AI’s current typing, and the Tera type is not resisted by at least one of the AI’s types, the AI will not tera.   
 * In scenarios apart from the ones listed above, AI will tera. 
-
-## 
-
-## 
-
-## 
-
-## 
-
-## 
-
-## 
 
 ## Key Doubles AI Elements
 
