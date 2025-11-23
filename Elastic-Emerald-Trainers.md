@@ -2,7 +2,8 @@
 # Elastic Emerald — Trainer Documentation
 
 -  Any specified EVs apply only to EV mode. 
-- There are some additional information such as some select AI notes for particular fights. (Note that unlike in vanilla Emerald, the best damaging move gets a +1 score.)
+- There are some additional information such as some select AI notes for particular fights. 
+	- Note that unlike in vanilla Emerald, the best damaging move gets a +1 score, so moves with a +1 score usually will tie with the best damaging move.
 
 ---
 
@@ -275,7 +276,10 @@
 
 ---
 
-### Lady Cindy — *Optional, Rematchable*
+### Lady Cindy 1 — *Optional, Rematchable*
+- Lady Cindy is intended to be an easy source of money. Happy Hour and Pay Day have been made to apply to the winner, so her uses of these moves increase the player's money if they win the battle.
+- The first Lady Cindy team increases by 3 levels after beating Roxanne and raises by an additional 3 levels after beating Brawly. These level increases raise her money yield.
+- Cindy's money yield is `200 * total sum of Pokemon levels; multiply by 2 once Happy Hour is used.` Not factoring any Pay Day boosts, this puts her at 9600 to start and 16,800 post-Brawly. 
 **Items:** Full Restore
 
 **Meowth** @ Oran Berry  
@@ -318,6 +322,8 @@
 ## Petalburg Woods
 
 ### Bug Catcher Lyle — *Optional*
+- Although Lyle is optional, it's required to fight Route Boss Aurelio
+- If Collector Darren has been defeated, Lyle's Pokemon increase by 2 levels (for Route Boss level scaling).
 **Cascoon** @ Poison Barb  
 - **Ability:** Shed Skin  
 - **Level:** 7  
@@ -386,7 +392,9 @@
 ---
 
 ### Youngster James — *Optional*
-**Special AI flags:** Force Setup First Turn
+- While Youngster James is optional, it's required to fight Route Boss Aurelio
+- If Collector Darren has been defeated, James' Pokemon increase by 2 levels (for Route Boss level-scaling)
+- **Special AI flags:** Force Setup First Turn
 
 **Zigzagoon** @ Ring Target  
 - **Ability:** Quick Feet  
@@ -407,7 +415,7 @@
 - **Moves:**
   - Flatter
   - Punishment
-  - Draining Kiss
+  - Confusion
   - Round
 
 **AI Notes:**  
@@ -417,7 +425,13 @@
 ---
 
 ### Cooltrainer Aurelio — *Optional Route Boss with rewards*
-**Pre-battle Note:** Aurelio heals before the fight.
+- **Battle Notes:** Requires beating **Youngster James** and **Bug Catcher Lyle** to fight.
+- If Collector Darren has been defeated, Aurelio's Pokemon increase by 2 levels (for level scaling).
+- In Restricted Mode, Aurelio can no longer be fought after beating Roxanne, to bound its Route Boss reward.
+- **Pre-battle Note:** Aurelio heals before the fight.
+- **Reward Notes:**  
+	- 1 Jaboca Berry and 1 Rowap Berry in non-Resource Mode;  
+	- 3 Jaboca Berries and 3 Rowap Berries in Resource Mode.
 
 **Clefairy (F)** @ Sticky Barb  
 - **Ability:** Magic Guard  
@@ -427,7 +441,7 @@
 - **IVs:** 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe  
 - **Moves:**
   - Trick
-  - Charge Beam
+  - Echoed Voice
   - Charm
   - Disarming Voice
 
@@ -456,14 +470,12 @@
   - Grassy Glide
 
 **AI Notes:**  
-- **Trick + Sticky Barb** has a **+2 score**, but if the target mon is faster, has no held item, and is expected to use a contact move, Trick only has a **50% chance** to get +1 score.  
+- **Trick + Sticky Barb** has a **+2 score**. However, if the target mon is faster, has no held item, and is expected to use a contact move, Trick only has a **22% chance** to get +1 score, and the other 78% of the time, it gets a -2 score.
 - If Trick was used the previous turn, there is a **50% chance** to skip all Trick incentives.
+- Trick is highly disincentivized if the player mon is holding a Mail.
+- If Echoed Voice is not the highest damaging move, the Pokemon is not Tormented, and the Pokemon cannot 2KO the target, Echoed Voice gets a +1 score.
 
-**Battle Notes:** Requires beating **Youngster James** and **Bug Catcher Lyle** to fight.
 
-**Reward Notes:**  
-- 1 Jaboca Berry and 1 Rowap Berry in non-Resource Mode;  
-- 3 Jaboca Berries and 3 Rowap Berries in Resource Mode.
 
 ---
 
