@@ -1391,22 +1391,22 @@
 
 #### Battle Girl Lilith
 **Riolu** @ Micle Berry  
-	**Ability**: Prankster  
-	**Level**: 15  
-	**EVs**: 20 HP / 20 Atk / 36 SpA / 20 Spe  
-	**Serious** Nature  
-	**IVs**: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
+- **Ability**: Prankster  
+- **Level**: 15  
+- **EVs**: 20 HP / 20 Atk / 36 SpA / 20 Spe  
+- **Serious** Nature  
+- **IVs**: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
 	- Me First  
 	- Mind Reader  
 	- Focus Blast  
 	- Iron Tail
 #### Sailor Brenden
 **Croagunk** @ Oran Berry  
-	Ability: Anticipation  
-	Level: 15  
-	EVs: 40 Atk / 20 Def / 20 SpD  
-	Hardy Nature  
-	IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
+- Ability: Anticipation  
+- Level: 15  
+- EVs: 40 Atk / 20 Def / 20 SpD  
+- Hardy Nature  
+- IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe  
 	- Mud-Slap  
 	- Poison Sting  
 	- Astonish  
@@ -1414,44 +1414,44 @@
 ### Battle Girl Jocelyn and Black Belt Cristian — Mandatory Double Battle
 #### Battle Girl Jocelyn
 **Crabrawler** @ Shell Bell  
-	Ability: Hyper Cutter  
-	Level: 16  
-	EVs: 16 HP / 34 Atk / 32 Def   (Excess Atk EVs)
-	Impish Nature  
-	IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
+- Ability: Hyper Cutter  
+- Level: 16  
+- EVs: 16 HP / 34 Atk / 32 Def   (Excess Atk EVs)
+- Impish Nature  
+- IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
 	- Upper Hand  
 	- Liquidation  
 	- Reversal  
 	- Dizzy Punch
 
 **Timburr** @ Silk Scarf  
-	Ability: Guts  
-	Level: 16  
-	EVs: 16 HP / 38 Atk / 24 Def  (Excess Atk EVs)
-	Adamant Nature  
-	IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
+- Ability: Guts  
+- Level: 16  
+- EVs: 16 HP / 38 Atk / 24 Def  (Excess Atk EVs)
+- Adamant Nature  
+- IVs: 15 HP / 18 Atk / 16 Def / 15 SpA / 15 SpD / 15 Spe  
 	- Force Palm  
 	- Smelling Salts  
 	- Payback  
 	- Helping Hand
 #### Black Belt Cristian
 **Sneasel-Hisui** @ Payapa Berry  
-	Ability: Pickpocket  
-	Level: 16  
-	EVs: 28 HP / 34 Atk / 36 Spe  (*Excess Atk EVs by 6 points)
-	Careful Nature  
-	IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
+- Ability: Pickpocket  
+- Level: 16  
+- EVs: 28 HP / 34 Atk / 36 Spe  (*Excess Atk EVs by 6 points)
+- Careful Nature  
+- IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
 	- Fake Out  
 	- Coaching  
 	- Trailblaze  
 	- Rock Smash
 
 **Mankey** @ Loaded Dice  
-	Ability: Vital Spirit  
-	Level: 16  
-	EVs: 20 HP / 36 Atk / 44 Spe  (*Excess Atk EVs by 12 points*)
-	Jolly Nature  
-	IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
+- Ability: Vital Spirit  
+- Level: 16  
+- EVs: 20 HP / 36 Atk / 44 Spe  (*Excess Atk EVs by 12 points*)
+- Jolly Nature  
+- IVs: 15 HP / 16 Atk / 15 Def / 15 SpA / 15 SpD / 18 Spe  
 	- Foresight  
 	- Power-Up Punch  
 	- Fury Swipes  
@@ -1471,45 +1471,45 @@
 - Brawly has 4 possible team formats: 3-mon singles, 4-mon singles, 3-mon doubles, 4-mon doubles. Below lists each.
 #### Gym Leader Brawly (4-mon Singles)
 **Meditite** @ Coba Berry
-	Ability: Pure Power  
-	Level: 17  
-	EVs: 48 Atk / 32 Def / 16 Spe  
-	Naive Nature  
-	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
-	- Low Kick  
+- Ability: Pure Power  
+- Level: 17  
+- EVs: 48 Atk / 32 Def / 16 Spe  
+- Naive Nature  
+- IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+	-  Low Kick  
 	- Psychic  
 	- Light Screen  
 	- Rock Tomb  
 
 **Pignite** @ Expert Belt  
-	Ability: Blaze  
-	Level: 17  
-	EVs: 8 HP / 48 Atk / 32 Def  
-	Naughty Nature  
-	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+- Ability: Blaze  
+- Level: 17  
+- EVs: 8 HP / 48 Atk / 32 Def  
+- Naughty Nature  
+- IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
 	- Grass Knot  
 	- Low Kick  
 	- Flame Charge  
 	- Work Up  
 
 **Pawniard** @ Protective Pads  
-	Ability: Inner Focus  
-	Level: 18  
-	Tera Type: Fighting  
-	EVs: 28 HP / 48 Atk / 28 Def  
-	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-	Impish Nature  
+- Ability: Inner Focus  
+- Level: 18  
+- Tera Type: Fighting  
+- EVs: 28 HP / 48 Atk / 28 Def  
+- IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+	- Impish Nature  
 	- Low Kick  
 	- Metal Claw  
 	- Taunt  
 	- Assurance  
 
 **Makuhita** @ Eviolite  
-	Ability: Sheer Force  
-	Level: 19  
-	EVs: 4 HP / 48 Atk / 48 Def  
-	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
-	Adamant Nature  
+- Ability: Sheer Force  
+- Level: 19  
+- EVs: 4 HP / 48 Atk / 48 Def  
+- IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+- Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
 	- Bulldoze 
@@ -1517,34 +1517,34 @@
 
 #### Gym Leader Brawly (3-mon Singles)
 **Meditite** @ Coba Berry
-	Ability: Pure Power  
-	Level: 17  
-	EVs: 48 Atk / 32 Def / 16 Spe  
-	Naive Nature  
-	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+- Ability: Pure Power  
+- Level: 17  
+- EVs: 48 Atk / 32 Def / 16 Spe  
+- Naive Nature  
+- IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
 	- Low Kick  
 	- Psychic  
 	- Light Screen  
 	- Rock Tomb  
 
 **Pawniard** @ Protective Pads  
-	Ability: Inner Focus  
-	Level: 18  
-	Tera Type: Fighting  
-	EVs: 28 HP / 48 Atk / 28 Def  
-	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-	Impish Nature  
+- Ability: Inner Focus  
+- Level: 18  
+- Tera Type: Fighting  
+- EVs: 28 HP / 48 Atk / 28 Def  
+- IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Impish Nature  
 	- Low Kick  
 	- Metal Claw  
 	- Taunt  
 	- Assurance  
 
 **Makuhita** @ Eviolite  
-	Ability: Sheer Force  
-	Level: 19  
-	EVs: 4 HP / 48 Atk / 48 Def  
-	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
-	Adamant Nature  
+- Ability: Sheer Force  
+- Level: 19  
+- EVs: 4 HP / 48 Atk / 48 Def  
+- IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+- Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
 	- Bulldoze 
@@ -1552,45 +1552,45 @@
 #### Gym Leader Brawly (4-mon Doubles)
 
 **Meditite** @ Coba Berry
-	Ability: Pure Power  
-	Level: 17  
-	EVs: 48 Atk / 32 Def / 16 Spe  
-	Naive Nature  
-	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+- Ability: Pure Power  
+- Level: 17  
+- EVs: 48 Atk / 32 Def / 16 Spe  
+- Naive Nature  
+- IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
 	- Low Kick  
 	- Psychic  
 	- Light Screen  
 	- Rock Tomb  
 
 **Pignite** @ Expert Belt  
-	Ability: Blaze  
-	Level: 17  
-	EVs: 8 HP / 48 Atk / 32 Def  
-	Naughty Nature  
-	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+- Ability: Blaze  
+- Level: 17  
+- EVs: 8 HP / 48 Atk / 32 Def  
+- Naughty Nature  
+- IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
 	- Grass Knot  
 	- Low Kick  
 	- Flame Charge  
 	- Helping Hand
 
 **Pawniard** @ Protective Pads  
-	Ability: Inner Focus  
-	Level: 18  
-	Tera Type: Fighting  
-	EVs: 28 HP / 48 Atk / 28 Def  
-	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-	Impish Nature  
+- Ability: Inner Focus  
+- Level: 18  
+- Tera Type: Fighting  
+- EVs: 28 HP / 48 Atk / 28 Def  
+- IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Impish Nature  
 	- Low Kick  
 	- Metal Claw  
 	- Taunt  
 	- Assurance  
 
 **Makuhita** @ Eviolite  
-	Ability: Sheer Force  
-	Level: 19  
-	EVs: 4 HP / 48 Atk / 48 Def  
-	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
-	Adamant Nature  
+- Ability: Sheer Force  
+- Level: 19  
+- EVs: 4 HP / 48 Atk / 48 Def  
+- IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+- Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
 	- Bulldoze 
@@ -1598,34 +1598,34 @@
 
 #### Gym Leader Brawly (3-mon Doubles)
 **Meditite** @ Coba Berry
-	Ability: Pure Power  
-	Level: 17  
-	EVs: 48 Atk / 32 Def / 16 Spe  
-	Naive Nature  
-	IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
+- Ability: Pure Power  
+- Level: 17  
+- EVs: 48 Atk / 32 Def / 16 Spe  
+- Naive Nature  
+- IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe  
 	- Low Kick  
 	- Psychic  
 	- Light Screen  
 	- Rock Tomb  
 
 **Pawniard** @ Protective Pads  
-	Ability: Inner Focus  
-	Level: 18  
-	Tera Type: Fighting  
-	EVs: 28 HP / 48 Atk / 28 Def  
-	IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-	Impish Nature  
+- Ability: Inner Focus  
+- Level: 18  
+- Tera Type: Fighting  
+- EVs: 28 HP / 48 Atk / 28 Def  
+- IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Impish Nature  
 	- Low Kick  
 	- Metal Claw  
 	- Taunt  
 	- Assurance  
 
 **Makuhita** @ Eviolite  
-	Ability: Sheer Force  
-	Level: 19  
-	EVs: 4 HP / 48 Atk / 48 Def  
-	IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
-	Adamant Nature  
+- Ability: Sheer Force  
+- Level: 19  
+- EVs: 4 HP / 48 Atk / 48 Def  
+- IVs: 26 HP / 24 Atk / 26 Def / 24 SpA / 26 SpD / 24 Spe
+- Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
 	- Bulldoze 
