@@ -15,7 +15,7 @@ This version’s contents end right before Mr.Briney takes the player to Dewford
 [Release Page](https://github.com/zenmodeman/elastic-emerald/releases)  
 [Main Spreadsheet](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing)  
 [Documentation Folder](https://drive.google.com/drive/folders/1r9yykx9H6t7KH1WKjZMBmJKSwGVNgmfJ?usp=sharing)
-[Curated Tera Types Distribution](curated-tera-type-distribution.md)
+[Curated Tera Type Distribution](curated-tera-type-distribution.md)
 # Debug Mode
 
 In this pre-release, Debug Mode is enabled, and will likely remain enabled until the full release. “Start \+ R” accesses the overworld debug menu. During a battle, “Select” will open the battle debug menu. In the Pokemon summary menu while not in a battle, “Select” will open the sprite debug menu, but this one is less useful for a player. 
