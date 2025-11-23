@@ -1,4 +1,6 @@
 # Curated Tera Type Distribution
+In Elastic Emerald, "Curated Tera Types" is an optional mode that gives Pokemon handpicked tera types, as an additional way to distinguish Pokemon of similar typings.
+
 This list covers only Pokemon that are permitted to Tera in Restricted Mode (i.e. generally have Tier Point values of 3 or less). Most other Pokemon do not have curated teras assigned, and  in non-Restricted Mode, they would just have randomly generated tera types based on the Pokemon's personality type.
 
 As listed below, some Pokemon can only Tera based on ability.
