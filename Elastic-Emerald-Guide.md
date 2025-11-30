@@ -4,6 +4,7 @@
 # About This Document
 
 Elastic Emerald is a romhack that gives the player monotype options, and it’s a game driven towards utilizing the game mechanics of Pokemon. Pokemon have been given buffs, but most buffs tend to be quite tame.  
+
 This guide serves to provide information about the current version of the Pokemon romhack Elastic Emerald. The current pre-release version is 0.1.2.
 
 # About Version 0.1.2
@@ -11,13 +12,13 @@ This guide serves to provide information about the current version of the Pokemo
 This version’s contents end right before Mr.Briney takes the player to Dewford. The available Pokemon are the ones listed in cells of the [Encounter Sheet](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?gid=1656689645) up to Encounter Location “Petalburg Grove”. Learnsets of available Pokemon have only been placed up to level 19\. Beyond that, the learnsets are a mess and should not be taken into consideration. 
 
 # Reference Links
-
-[Release Page](https://github.com/zenmodeman/elastic-emerald/releases)  
-
-[Main Spreadsheet](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing)  
-[Documentation Folder](https://drive.google.com/drive/folders/1r9yykx9H6t7KH1WKjZMBmJKSwGVNgmfJ?usp=sharing)
-
-[Curated Tera Type Distribution](curated-tera-type-distribution)
+### Outside the Wiki
+- [Release Page](https://github.com/zenmodeman/elastic-emerald/releases)  
+- [Main Spreadsheet](https://docs.google.com/spreadsheets/d/1w00UPV-e9T6S0IAVSUsqH232ncC6fKQn9mSTrP3aMPY/edit?usp=sharing)  
+### Within the Wiki
+- [Curated Tera Type Distribution](curated-tera-type-distribution)
+- [Tier Points Distribution](tier-points)
+- [Elastic Emerald Trainers](elastic-emerald-trainers)
 # Debug Mode
 
 In this pre-release, Debug Mode is enabled, and will likely remain enabled until the full release. “Start \+ R” accesses the overworld debug menu. During a battle, “Select” will open the battle debug menu. In the Pokemon summary menu while not in a battle, “Select” will open the sprite debug menu, but this one is less useful for a player. 
@@ -45,6 +46,7 @@ The debug menu can help get out of weird states by enabling warping and such, an
 * The gen 9 catch rate boost to low-level Pokemon (below level 13\) is in effect, and this catch rate multiplier makes the hidden Quick Ball in Route 104 a guaranteed catch on most pokemon. This can serve as a fail-safe for one cumbersome early encounter.   
 * Devon Corp First Floor now has an elderly man who changes IVs based on Bottle Caps. The custom Plain Bottle Caps is a more abundant variant that sets a single stat’s IVs to 15\. The player begins with 24 Plain Bottle Caps in their PC.  
 * Gym Leaders now have the option to be battled in either Single or Double battles.
+* Steven's Room can only be accessed after beating Brawly and also fighting the Black Belts right outside of Steven's Room. Steven gives the player a Tera Orb. 
 
 # Mode Options
 
@@ -132,7 +134,6 @@ A points system is applied to the player's team such that individual Pokemon get
 - This setting is not available in Monotype mode, since Monotype is already a substantial restriction on its own.
 - The team points cap is 20.
 - An individual Pokemon can have a points value up to 6 points; the average Points value is 3.
-- As an initial mock-up, much more Pokemon have a Points value of 3 than will be the case eventually. 
 - A Pokemon's points value can decrease with progression, such as with early evolution Pokemon.
 - A Pokemon's points value can increase after evolution. If an evolution causes the points value to exceed the cap, the evolution is auto-boxed into the PC. The exception is Shedinja which will simply not be generated upon Ninjask's evolution if its evolution would cause the points value to be exceeded.
 ## Curated Tera Types
@@ -141,7 +142,7 @@ Choosing this option results in Tera Types being fixed and handpicked for a give
 - If this mode is not chosen, Tera Types will be randomly generated based on Personality Value . 
 - Regardless of whether the Tier Points setting is chosen, if Restricted Mode is enabled, Pokemon with a Tier Points value of 4 or higher cannot Tera, aside from specific exceptions for certain forms or ability combinations.
 - **Monotype Mode integration:**
-	- If a Pokemon's  Personality Value tera type is either the chosen monotype or Tera Stellar, it takes precedence over the curated tera type. Otherwise, the curated tera type is used.
+	- If a Pokemon's Personality Value tera type is either the chosen monotype or Tera Stellar, it takes precedence over the curated tera type. Otherwise, the curated tera type is used.
 	- The player can only Tera into either the designated Monotype or Tera Stellar; this means that Pokemon whose curated Tera Types are the chosen monotype or Stellar are guaranteed to be able to tera regardless of their personality value.
 	- The Restricted Mode condition of Tier Points 4+ still applies, but if Restricted Mode is not chosen, any Pokemon whose personality value leads to the chosen monotype or Tera Stellar is able to Tera.
 
@@ -160,6 +161,7 @@ Current Level Caps:
 * Until beating Collector Darren (Route 104, below Rustboro): 13  
 * Until beating Roxanne: 15  
 * Until beating Brawly: 19
+* Until beating Route 110 Rival: 23
 
 ## EV Mode
 
