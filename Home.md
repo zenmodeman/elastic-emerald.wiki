@@ -8,3 +8,4 @@ Welcome to the elastic-emerald wiki!
 [Elastic Emerald Trainers](elastic-emerald-trainers): breakdown of Trainer information, including which ones are mandatory or optional; some trainers also have in-line notes about pieces of AI logic relevant to them.
 
 [Curated Tera Type Distribution](curated-tera-type-distribution): a display of the distribution of Curated Tera Types.
+[Tier Points](tier-points): a display of the Tier Points assigned in the Tiered option of the game.
