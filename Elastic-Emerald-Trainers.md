@@ -1479,7 +1479,7 @@
 	-  Low Kick  
 	- Psychic  
 	- Light Screen  
-	- Rock Tomb  
+	- Aerial Ace  
 
 **Pignite** @ Expert Belt  
 - Ability: Blaze  
@@ -1512,7 +1512,7 @@
 - Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
-	- Bulldoze 
+	- Rock Tomb
 	- Body Slam  
 
 #### Gym Leader Brawly (3-mon Singles)
@@ -1525,7 +1525,7 @@
 	- Low Kick  
 	- Psychic  
 	- Light Screen  
-	- Rock Tomb  
+	- Aerial Ace  
 
 **Pawniard** @ Protective Pads  
 - Ability: Inner Focus  
@@ -1547,7 +1547,7 @@
 - Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
-	- Bulldoze 
+	- Rock Tomb 
 	- Body Slam
 #### Gym Leader Brawly (4-mon Doubles)
 
@@ -1560,7 +1560,7 @@
 	- Low Kick  
 	- Psychic  
 	- Light Screen  
-	- Rock Tomb  
+	- Aerial Ace  
 
 **Pignite** @ Expert Belt  
 - Ability: Blaze  
@@ -1593,7 +1593,7 @@
 - Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
-	- Bulldoze 
+	- Rock Tomb 
 	- Body Slam  
 
 #### Gym Leader Brawly (3-mon Doubles)
@@ -1606,7 +1606,7 @@
 	- Low Kick  
 	- Psychic  
 	- Light Screen  
-	- Rock Tomb  
+	- Aerial Ace  
 
 **Pawniard** @ Protective Pads  
 - Ability: Inner Focus  
@@ -1628,5 +1628,5 @@
 - Adamant Nature  
 	- Bulk Up  
 	- Force Palm  
-	- Bulldoze 
+	- Rock Tomb 
 	- Body Slam  
